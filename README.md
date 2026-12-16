@@ -24,4 +24,4 @@
 | 12 | 23-10-2026 | UTS | https://drive.google.com/file/d/1wpy6hmYbJXJDAaniUrGMbk2hhebVT3Vb/view?usp=sharing | https://drive.google.com/file/d/1Pwidibx2xIoP5B8b0_ZgLnkVcFj3RLZx/view?usp=drive_link | https://github.com/febrianaamq/cinelist_uts |
 | 13 | 30-10-2026 | 12 | - | - | - |
 | 14 | 06-11-2026 | 13 | - | - | - |
-| 15 | 18-12-2026 | UAS | - | - | - |
+| 15 | 18-12-2026 | UAS | - | - | https://github.com/febrianaamq/cinelist_uts |
