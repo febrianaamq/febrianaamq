@@ -22,6 +22,6 @@
 | 10 | 09-10-2026 | 10 | https://drive.google.com/file/d/1I7FrBYTMlik2qCGizGDG1594r-0McpX3/view?usp=sharing | https://drive.google.com/file/d/16kxAl3zEjQZxmOzPK4uew16Fe2GHibMl/view?usp=drive_link | https://github.com/febrianaamq/game_app |
 | 11 | 16-10-2026 | 11 | https://drive.google.com/file/d/1xDqxxfSCWePZ-Z591g-PcOhFg7K-tszM/view?usp=sharing | https://drive.google.com/file/d/107BfCux2gZcFh-FSBOUNyyTfcGnAFtPC/view?usp=drive_link | https://github.com/febrianaamq/tasbih_getx |
 | 12 | 23-10-2026 | UTS | https://drive.google.com/file/d/1wpy6hmYbJXJDAaniUrGMbk2hhebVT3Vb/view?usp=sharing | https://drive.google.com/file/d/1Pwidibx2xIoP5B8b0_ZgLnkVcFj3RLZx/view?usp=drive_link | https://github.com/febrianaamq/cinelist_uts |
-| 13 | 30-10-2026 | 12 | - | - | https://github.com/febrianaamq/lokasi_flutter |
-| 14 | 06-11-2026 | 13 | - | - | - |
+| 13 | 30-10-2026 | 12 | https://drive.google.com/file/d/1-6E1FsD_aPMK3aY3-cV4OTGbHZ5QRLiC/view?usp=drive_link | https://drive.google.com/file/d/1TEx93myFKqCXk4Cgb_2gloqjs6fbINsY/view?usp=drive_link | https://github.com/febrianaamq/lokasi_flutter |
+| 14 | 06-11-2026 | 13 | https://drive.google.com/file/d/1QEt2ZZWgXVROdxpQpqcGJuQEMRnK-cuj/view?usp=drive_link | https://drive.google.com/file/d/1N31sE5m0nw-kSbpLVDzCqlHaqheyc52A/view?usp=drive_link | https://github.com/febrianaamq/flutter_crud_api |
 | 15 | 18-12-2026 | UAS | - | - | https://github.com/febrianaamq/cinelist_uts |
